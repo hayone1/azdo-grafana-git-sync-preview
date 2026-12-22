@@ -15,6 +15,6 @@
   },
   "devDependencies": {
     "playwright": "^1.65.1",
-    "tfx-cli": "^0.21.0"
+    "tfx-cli": "^0.24.2"
   }
 }
